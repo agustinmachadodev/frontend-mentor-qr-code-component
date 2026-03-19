@@ -1,22 +1,22 @@
 # Frontend Mentor - QR Code Component
 
-## Overview
+## Descripción
 Este es mi primer proyecto de Frontend Mentor. Consiste en recrear un componente de código QR a partir de un diseño dado utilizando HTML y CSS.
 
-## Screenshot
+## Captura
 
 ![Screenshot](./screenshot.png)
 
-## Built with
+## Tecnologías uilizadas
 - HTML
 - CSS
 - Flexbox
 
-## What I learned
+## Lo que aprendí
 En este proyecto practiqué:
 - Cómo centrar elementos usando Flexbox
 - Cómo estructurar un layout simple
 - Uso de variables CSS para colores
 
-## Author
+## Autor
 - GitHub: https://github.com/agustinmachadodev
